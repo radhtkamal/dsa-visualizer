@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Plus, Minus, Eye, Code, RotateCcw, ArrowRight, Trash2 } from 'lucide-react';
+import faviconSvg from '../../favicon.svg';
 
 const DataStructuresVisualizer = () => {
   const [activeTab, setActiveTab] = useState('arrays');
@@ -190,9 +191,12 @@ int size = line.size();`
 
   return (
     <div className="w-full max-w-6xl mx-auto p-6 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl shadow-lg">
-      <h1 className="text-3xl font-bold text-center mb-6 text-indigo-900">
-        Interactive Data Structures Visualizer
-      </h1>
+      <div className="flex items-center justify-center gap-3 mb-6">
+        <img src={faviconSvg} alt="DSA Visualizer Logo" className="w-12 h-12" />
+        <h1 className="text-3xl font-bold text-indigo-900">
+          Interactive Data Structures Visualizer
+        </h1>
+      </div>
 
       {/* Tabs */}
       <div className="flex gap-2 mb-6 flex-wrap">
@@ -644,6 +648,11 @@ int size = line.size();`
             <div className="text-gray-700">Use: Task scheduling</div>
           </div>
         </div>
+      </div>
+
+      {/* Footer */}
+      <div className="mt-8 text-center text-sm text-gray-600 border-t border-gray-200 pt-6">
+        <p>Made with ❤️ by Radh Kamal • January 9, 2026</p>
       </div>
     </div>
   );
